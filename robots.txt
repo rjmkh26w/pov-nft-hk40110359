@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://pov-nft-hk40110359.vercel.app/sitemap.xml
